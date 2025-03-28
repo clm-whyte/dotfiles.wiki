@@ -1,4 +1,0 @@
-# Ghostty
-# ZSH
-## Prompt
-### Starship
