@@ -1,0 +1,3 @@
+# Fish
+# Nushell
+# ZSH
